@@ -1,0 +1,14 @@
+body {
+    width: 0;
+    background-color: #87CEEB;
+    display: grid;
+    place-items: center;
+}
+
+.file {
+    background: white;
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 50vw;
+
+}
