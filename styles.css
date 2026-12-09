@@ -1,14 +1,38 @@
 body {
-    width: 0;
-    background-color: #87CEEB;
-    display: grid;
-    place-items: center;
+     scrollbar-width: none;
+     overflow: hidden;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    overflow: hidden;
 }
 
 .file {
-    background: white;
-    max-width: 550px;
-    margin: 50px auto;
-    padding: 50vw;
+    background-color: #000000;
+    width: 500px;
+    height: 650px;
+    max-width: 100%;
+    aspect-ratio: 535/703;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 50px;
+}
 
+.document {
+    background: white;
+    width: 79%;
+    height: 80.5%;  
+    border-radius: 8px;
+    padding: 10px;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.621), rgba(255, 255, 255, 0.648)), url(images/Red-John-Smiley-Face.svg);
+    background-size: 90%;
+    background-repeat: no-repeat;
+    background-position: center;
 }
